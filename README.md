@@ -171,3 +171,13 @@ ping <vm-ip>             ! from router, ping a VM on another site
 - **ACLs** — filter inter-site traffic between LAN subnets using extended ACLs applied inbound/outbound on WAN interfaces
 - **Route filtering** — BGP prefix lists and route maps to control what each site advertises or receives
 - **Linux Route Reflector** — replace R1/R2 with Ubuntu + FRRouting using `route-reflector-client` equivalent config via `vtysh`
+- **VLAN configuration with switches + ROAS config on Routers** — Advertise sub interfaces to simulate real world scenarios where each site has many vlans
+- **Inter-vlan routing controlled by L3 switches** — Inter-vlan routing controlled by L3 switch for each site. inter-vlan ACLs on L3 switches for local VLAN traffic.
+- **HSRP** — virtual gateway redundancy on the LAN side, pairs well with the dual-router per site design
+- **NAT/PAT** — simulate internet access from branch sites through HQ, NAT overload on R1/R2
+- **STP + Port Security** — spanning tree and MAC address limits once switches are added
+- **DHCP Snooping + DAI** — prevent rogue DHCP servers and ARP spoofing on LAN segments
+- **SSH Hardening** — secure vty lines with SSH, local auth, access-class ACLs
+- **OSPF Cost Tuning** — manipulate path preference across WAN links for traffic engineering
+- **IPv6 + OSPFv3** — dual stack on existing interfaces, OSPFv3 as IPv6 IGP, BGP IPv6 address family
+- **QoS** — mark and queue traffic on WAN links, prioritise certain VLANs over others
